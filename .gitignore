@@ -1,0 +1,5 @@
+# Ignore the virtual environment
+streamlit-env/
+
+# Ignore joblib data models
+*.joblib
